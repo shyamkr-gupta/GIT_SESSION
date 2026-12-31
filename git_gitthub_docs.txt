@@ -1,0 +1,49 @@
+GIT AND GITHUB
+1.WHAT IS GIT
+2.WHAT IS GITHUB
+3.HISTORY OF GIT
+4.DIFFERENCE BETWEEN CENTALIZED AND DISTRIBUTED SYSTEM
+
+git --version
+git config --global user.name "username"
+git config --global user.email "email_address"
+
+git init
+git status
+git add file name / git add .
+
+git commit -m "commit message"
+
+git log / git log --oneline
+
+git branch
+git branch_name
+git switch branch_name
+git merge branch_name
+git branch -d branch_name
+
+git stash
+git stash pop
+git stash list
+
+git restore --filename
+
+git tag -a version_number -m "message"
+git tag version_number
+
+git rebase main
+
+git clone repository_address/link
+
+git push origin main
+git pull origin main
+
+
+
+
+
+
+
+
+
+
